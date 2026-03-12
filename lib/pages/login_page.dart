@@ -69,7 +69,6 @@ class _LoginPageState extends State<LoginPage> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  // Logo
                   Container(
                     width: 80,
                     height: 80,
@@ -105,7 +104,6 @@ class _LoginPageState extends State<LoginPage> {
 
                   const SizedBox(height: 24),
 
-                  // Username field
                   TextField(
                     controller: _usernameController,
                     decoration: InputDecoration(
@@ -129,7 +127,6 @@ class _LoginPageState extends State<LoginPage> {
 
                   const SizedBox(height: 16),
 
-                  // Password field
                   TextField(
                     controller: _passwordController,
                     obscureText: true,
@@ -154,7 +151,6 @@ class _LoginPageState extends State<LoginPage> {
 
                   const SizedBox(height: 24),
 
-                  // Login button
                   SizedBox(
                     width: double.infinity,
                     height: 48,

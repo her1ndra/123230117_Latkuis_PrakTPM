@@ -54,7 +54,6 @@ class _OrderPageState extends State<OrderPage> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            // Gambar makanan
             ClipRRect(
               borderRadius: BorderRadius.circular(16),
               child: Image.asset(
@@ -66,7 +65,6 @@ class _OrderPageState extends State<OrderPage> {
             ),
             const SizedBox(height: 16),
 
-            // Nama & harga
             Text(
               widget.namaMenu,
               style: const TextStyle(
@@ -86,7 +84,6 @@ class _OrderPageState extends State<OrderPage> {
             ),
             const SizedBox(height: 20),
 
-            // Input jumlah
             TextField(
               controller: _jumlahController,
               keyboardType: TextInputType.number,
@@ -111,7 +108,6 @@ class _OrderPageState extends State<OrderPage> {
             ),
             const SizedBox(height: 16),
 
-            // Tombol Submit
             SizedBox(
               width: double.infinity,
               height: 48,
@@ -154,7 +150,6 @@ class _OrderPageState extends State<OrderPage> {
             ),
             const SizedBox(height: 20),
 
-            // Total Harga
             Text(
               'Total Harga: ${_formatPrice(_totalHarga)}',
               style: const TextStyle(

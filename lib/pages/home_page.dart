@@ -77,7 +77,6 @@ class _HomePageState extends State<HomePage> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            // Greeting
             Padding(
               padding: const EdgeInsets.fromLTRB(16, 20, 16, 0),
               child: Text(
@@ -113,7 +112,6 @@ class _HomePageState extends State<HomePage> {
               ),
             ),
 
-            // Daftar Menu title
             const Padding(
               padding: EdgeInsets.fromLTRB(16, 16, 16, 10),
               child: Text(
@@ -126,7 +124,6 @@ class _HomePageState extends State<HomePage> {
               ),
             ),
 
-            // Grid Menu
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 12),
               child: GridView.builder(
